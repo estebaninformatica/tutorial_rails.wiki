@@ -17,7 +17,7 @@ _Agregar en el modelo que se quiera usar:_
 require "hotel_logger"
 ```
 
-_Llamar con : _
+_Llamar con :_
 ```ruby
 API_V2_LOGGER.info content.to_json
 ```
