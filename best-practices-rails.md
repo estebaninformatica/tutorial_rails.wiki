@@ -25,6 +25,9 @@ Inspired from [Rails AntiPatterns](#http://railsantipatterns.com)
 
 delegate the fields between your models
 
+:allow_nil - if set to true, prevents a NoMethodError to be raised
+
+
 ```ruby
 #bad
 
